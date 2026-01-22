@@ -1,0 +1,8 @@
+{
+  "name": "Copy of  Jesse ",
+  "description": "Jesse - Find and apply for jobs with top companies worldwide. Build your profile and track your applications seamlessly.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone"
+  ]
+}

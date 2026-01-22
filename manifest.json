@@ -1,0 +1,29 @@
+{
+  "short_name": "Jesse",
+  "name": "Jesse Job Finder",
+  "description": "Jesse - Find and apply for jobs with top companies worldwide. Build your profile and track your applications seamlessly.",
+  "icons": [
+    {
+      "src": "/assets/icons/icon-192.svg",
+      "type": "image/svg+xml",
+      "sizes": "192x192",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/icons/icon-512.svg",
+      "type": "image/svg+xml",
+      "sizes": "512x512",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/icons/icon-maskable-512.svg",
+      "type": "image/svg+xml",
+      "sizes": "512x512",
+      "purpose": "maskable"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#2563eb",
+  "background_color": "#f8fafc"
+}

@@ -1,0 +1,13 @@
+# Netlify configuration for deploying the Jesse job application
+
+# Build settings
+[build]
+  # This project does not have a build step, so we specify the root directory as the publish source.
+  publish = "."
+
+# Redirect rule for Single Page Applications (SPAs)
+# This ensures that all paths are redirected to index.html, allowing Angular's router to handle them.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
